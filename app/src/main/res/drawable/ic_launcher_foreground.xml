@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Folder Base -->
+    <path
+        android:fillColor="#3870FF"
+        android:pathData="M24,30 h18 l6,6 h36 c2.2,0 4,1.8 4,4 v38 c0,2.2 -1.8,4 -4,4 H24 c-2.2,0 -4,-1.8 -4,-4 V34 c0,-2.2 1.8,-4 4,-4 Z" />
+    <!-- Folder Front Cover (Slightly lighter blue for depth offset) -->
+    <path
+        android:fillColor="#4F82FF"
+        android:pathData="M20,44 h64 c2.2,0 4,1.8 4,4 v30 c0,2.2 -1.8,4 -4,4 H20 c-2.2,0 -4,-1.8 -4,-4 V48 c0,-2.2 1.8,-4 4,-4 Z" />
+    <!-- White Code Bracket symbols on the folder cover -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,51 l-6,6 l6,6 M43,51 l6,6 l-6,6 M55,54 h6"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Neon search icon overlay (green/cyan) in bottom right corner of icon -->
+    <path
+        android:fillColor="#00F0FF"
+        android:pathData="M72,60 A10,10 0 1 0 72,80 A10,10 0 1 0 72,60 A10,10 0 1 0 72,60 M79,77 l9,9"
+        android:strokeWidth="3.5"
+        android:strokeColor="#00F0FF"
+        android:strokeLineCap="round" />
+</vector>

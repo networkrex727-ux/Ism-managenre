@@ -1,0 +1,6 @@
+{
+  "name": "OSM Manager",
+  "description": "Pro Max Legendary Code Search & Replace File Manager. Implements ZIP importing, multi-file bulk replace, path-aware code editor, offline-first workspace updates, and an interactive AI code helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
